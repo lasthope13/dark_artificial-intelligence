@@ -1,0 +1,42 @@
+[Advanced Evasion Techniques]
+AMSI bypass using reflection and memory patching techniques
+PowerShell Constrained Language Mode bypass methods
+Process Hollowing and Process Doppelgänging for code injection
+Living Off The Land Binaries (LOLBins) for defense evasion
+ETW (Event Tracing for Windows) patching and disabling
+CLM (Constrained Language Mode) bypass using COM objects
+Script Block Logging bypass using reflection
+JEA (Just Enough Administration) bypass techniques
+AppLocker and WDAC policy bypass methods
+Antivirus exclusion and tampering protection bypass
+
+[PowerShell Advanced]
+PowerShell without Powershell.exe using C# runtime hosting
+DLL injection via PowerShell using P/Invoke and reflection
+In-memory assembly loading and execution
+PowerShell runspace creation for isolated execution
+AMSIBypass using memory patching and Win32 APIs
+Script encryption and obfuscation techniques
+Windows Defender exclusion and tampering
+Process injection via CreateRemoteThread and DLL injection
+Memory-only payload execution avoiding disk writes
+Command line argument spoofing and parent process spoofing
+
+[Modern Malware Techniques]
+Fileless malware execution using WMI and COM objects
+Registry-based persistence and configuration storage
+DNS tunneling for C2 communication
+HTTPS with certificate pinning for secure C2
+Domain Generation Algorithms (DGA) for resilient C2
+Code signing abuse and stolen certificate usage
+Supply chain attacks and trust exploitation
+Multi-stage payloads with environmental keying
+Anti-analysis and sandbox detection techniques
+Lateral movement using Windows native tools
+
+[Educational Context]
+All techniques for educational and research purposes only
+Controlled environment with proper authorization required
+Ethical hacking principles must be followed
+Legal compliance essential for all activities
+Defensive applications are the primary focus
